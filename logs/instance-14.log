@@ -1,10 +1,200 @@
-Running Tabu Search on instance: instance-14.txt
-Configurations tested: 5
+=== Execution at 2025-10-24 03:47:30 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1018 Time=601s Feasible=Yes
 
-    Configuration              Value       Time(s)   Feasible  Iter    Conv Iter
-    ----------------------------------------------------------------------------
-    STANDARD                   253.00      1804      Yes       155     6.0     
-    STANDARD+BEST              8202.00     1808      Yes       111     111.0   
-    STANDARD+TENURE            374.00      1800      Yes       145     37.0    
-    STRATEGIC_OSCILLATION      253.00      1805      Yes       187     6.0     
-    INTENSIFICATION_RESTART    253.00      1800      Yes       136     6.0     
+=== Execution at 2025-10-24 03:47:30 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1387 Time=601s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:30 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1018 Time=601s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:31 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1018 Time=602s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:32 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1018 Time=602s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:35 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1158 Time=606s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:36 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=607s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:36 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=607s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:36 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=607s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:36 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1307 Time=608s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:37 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1387 Time=609s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:38 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=609s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:39 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1307 Time=609s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:39 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=610s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:39 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=610s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:40 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1807 Time=611s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:40 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=611s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:41 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=612s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:41 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=612s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:41 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1539 Time=613s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:42 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=613s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:42 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=613s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:42 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1667 Time=613s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:42 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=3210 Time=614s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:43 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=614s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:43 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=614s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:43 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1307 Time=614s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:44 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=615s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:44 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1387 Time=615s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:44 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=616s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:45 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=616s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:45 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1387 Time=617s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:45 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=616s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:46 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=618s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:48 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1158 Time=619s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:48 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=619s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:48 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1307 Time=619s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:48 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:48 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1230 Time=619s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=619s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=621s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:49 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=621s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:50 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
+=== Execution at 2025-10-24 03:47:50 ===
+Running instance: instance-14.txt
+STANDARD+BEST -> Value=1085 Time=620s Feasible=Yes
+
